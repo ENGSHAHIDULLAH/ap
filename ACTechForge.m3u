@@ -5,8 +5,6 @@ https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 https://tvsen6.aynaott.com/YrVDF8gujkdh/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Jago News 24
 https://live.shamim-iptv.workers.dev/jagonews24.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",STAR SPORTS 2 HD
-https://tvsen7.aynaott.com/ssport2hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SAUDI QURAN
 https://stream.ottplus.bd/live/islamic_tv/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",BANGLA TV
@@ -19,8 +17,6 @@ https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SONY AHTT
 https://stream.ottplus.bd/live/sony_aath_abr/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ZEE BANGLA SD
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",AKASH AHTT
 https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ZEE BANGLA CINE SD
@@ -29,12 +25,10 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
 https://stream.ottplus.bd/live/and_tv_hd_abr/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ZEE TV HD
 https://stream.ottplus.bd/live/zee_tv_hd_abr/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ZEE ANMOL HD
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",PeaceTvBangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SONY HD
 https://stream.ottplus.bd/live/sony_ent_sd_abr/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SONY SAB HD
-https://stream.ottplus.bd/live/sub_hd_abr/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SONY MAX
 https://stream.ottplus.bd/live/sony_max_sd_abr/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SONY MAX HD
@@ -51,10 +45,6 @@ https://stream.ottplus.bd/live/zee_action_abr/index.m3u8
 https://stream.ottplus.bd/live/zee_bollywood_abr/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",GOLDMINES
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Bein Sports
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/6625.ts
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Bein Sports xtra
-https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Somoy TV
 https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ATN Bangla
@@ -143,28 +133,8 @@ http://202.70.146.135:8000/play/a05o/index.m3u8
 http://27.124.71.27/Love_Nature/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Animal Planet
 http://27.124.71.27/Animal_Planet/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Zoom
-https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Dhoom Music
-http://103.175.73.12:8080/live/378/378_0.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ENT | Dangal TV
-https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony Max
 https://stream.ottplus.bd/live/sony_max_sd_abr/live/sony_max_sd_720/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",DANGAL2
-https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",DD Bharati
-https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",DD National HD
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Aaj Tak HD
-https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Aap Ki Adalat
-https://amg01550-indiatv-indiatv-aapkiadalat-mi-xiaomi-n5tuk.amagi.tv/playlist/amg01550-indiatv-indiatv-aapkiadalat-mi-xiaomi/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Republic TV
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ZEE BUSINESS
-https://dwby15d04agvq.cloudfront.net/index_1.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Travel XP Bangla
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/20622.ts
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",TLC
@@ -187,12 +157,6 @@ http://103.175.73.12:8080/live/270/270_0.m3u8
 http://103.175.73.12:8080/live/13/13_0.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",9XM
 http://103.175.73.12:8080/live/155/155_0.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",E24
-http://103.175.73.12:8080/live/159/159_0.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Music India
-http://103.175.73.12:8080/live/158/158_0.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Hindi Hits HD
-http://146.59.253.52:8080/hindihitshd/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Baallee
 https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",And Pictures HD

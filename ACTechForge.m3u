@@ -53,8 +53,6 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8
 https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 #EXTINF:-1 tvg-chno="31" tvg-logo="https://imgur.com/79g2kMA.png",startjalsa
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-chno="38" tvg-logo="https://imgur.com/79g2kMA.png",BANGLAVISION
-https://stream.ottplus.bd/live/zee_cinema_hd_abr/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",DISNEY CHANNEL [IN]
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Love Natural

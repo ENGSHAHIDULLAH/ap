@@ -1,62 +1,65 @@
 #EXTM3U
 #EXTINF:-1 tvg-chno="1"  tvg-logo="https://imgur.com/79g2kMA.png",T zeebangla
-https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://imgur.com/79g2kMA.png",PeaceTvBangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-logo="https://imgur.com/79g2kMA.png",zee bang
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1 tvg-chno="31" tvg-logo="https://imgur.com/79g2kMA.png",Rtv
+#EXTINF:-1 tvg-chno="3" tvg-logo="https://imgur.com/79g2kMA.png",ary pakistan
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-logo="https://imgur.com/79g2kMA.png",Rtv
 https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-logo="https://imgur.com/79g2kMA.png",ATN News
+#EXTINF:-1 tvg-chno="5" tvg-logo="https://imgur.com/79g2kMA.png",ATN News
 https://app.ncare.live/live-orgin/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8
-#EXTINF:-1 tvg-chno="5" tvg-logo="https://imgur.com/79g2kMA.png",Channel I
+#EXTINF:-1 tvg-chno="6" tvg-logo="https://imgur.com/79g2kMA.png",humtv pakistan
+https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-logo="https://imgur.com/79g2kMA.png",Channel I
 https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
-#EXTINF:-1 tvg-chno="6" tvg-logo="https://imgur.com/79g2kMA.png",rajdhanitv
+#EXTINF:-1 tvg-chno="8" tvg-logo="https://imgur.com/79g2kMA.png",rajdhanitv
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-#EXTINF:-1 tvg-chno="7" tvg-logo="https://imgur.com/79g2kMA.png",SA TV
+#EXTINF:-1 tvg-chno="9" tvg-logo="https://imgur.com/79g2kMA.png",SA TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-chno="8" tvg-logo="https://imgur.com/79g2kMA.png",Deepto
+#EXTINF:-1 tvg-chno="10" tvg-logo="https://imgur.com/79g2kMA.png",Deepto
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-#EXTINF:-1 tvg-chno="9" tvg-logo="https://imgur.com/79g2kMA.png",ruposibanga
+#EXTINF:-1 tvg-chno="11" tvg-logo="https://imgur.com/79g2kMA.png",ruposibanga
 https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-chno="17" tvg-logo="https://imgur.com/79g2kMA.png",News 24
+#EXTINF:-1 tvg-chno="12" tvg-logo="https://imgur.com/79g2kMA.png",News 24
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
-#EXTINF:-1 tvg-chno="18" tvg-logo="https://imgur.com/79g2kMA.png",boishakhi
+#EXTINF:-1 tvg-chno="13" tvg-logo="https://imgur.com/79g2kMA.png",boishakhi
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:-1 tvg-chno="19" tvg-logo="https://imgur.com/79g2kMA.png",ekhon tv
+#EXTINF:-1 tvg-chno="14" tvg-logo="https://imgur.com/79g2kMA.png",ekhon tv
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-chno="20" tvg-logo="https://imgur.com/79g2kMA.png",masranga
+#EXTINF:-1 tvg-chno="15" tvg-logo="https://imgur.com/79g2kMA.png",masranga
 https://mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-chno="21" tvg-logo="https://imgur.com/79g2kMA.png",Deshe Bideshe
+#EXTINF:-1 tvg-chno="16" tvg-logo="https://imgur.com/79g2kMA.png",Deshe Bideshe
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
-#EXTINF:-1 tvg-chno="22" tvg-logo="https://imgur.com/79g2kMA.png",Deshi TV
+#EXTINF:-1 tvg-chno="17" tvg-logo="https://imgur.com/79g2kMA.png",Deshi TV
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-chno="23" tvg-logo="https://imgur.com/79g2kMA.png",Probashi TV
+#EXTINF:-1 tvg-chno="18" tvg-logo="https://imgur.com/79g2kMA.png",Probashi TV
 http://158.69.24.53:8080/probashi_tv/index.m3u8
-#EXTINF:-1 tvg-chno="24" tvg-logo="https://imgur.com/79g2kMA.png",21tv
+#EXTINF:-1 tvg-chno="19" tvg-logo="https://imgur.com/79g2kMA.png",21tv
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
-#EXTINF:-1 tvg-chno="28" tvg-logo="https://imgur.com/79g2kMA.png",gtv
+#EXTINF:-1 tvg-chno="20" tvg-logo="https://imgur.com/79g2kMA.png",gtv
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8
-#EXTINF:-1 tvg-chno="30" tvg-logo="https://imgur.com/79g2kMA.png",NEWS 21 BANGLA
+#EXTINF:-1 tvg-chno="21" tvg-logo="https://imgur.com/79g2kMA.png",NEWS 21 BANGLA
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:-1 tvg-chno="31" tvg-logo="https://imgur.com/79g2kMA.png",Jago News 24
+#EXTINF:-1 tvg-chno="22" tvg-logo="https://imgur.com/79g2kMA.png",Jago News 24
 https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-logo="https://imgur.com/79g2kMA.png",channel 
+#EXTINF:-1 tvg-chno="23" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",DISNEY CHANNEL [IN]
+#EXTINF:-1 tvg-chno="24" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Love Natural
+EXTINF:-1 tvg-chno="25" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 http://27.124.71.27/Love_Nature/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",sanda tv
+EXTINF:-1 tvg-chno="26" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 http://27.124.71.27/Animal_Planet/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Hindi Movies 3
+EXTINF:-1 tvg-chno="27" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",ekhon tv
+EXTINF:-1 tvg-chno="28" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",carttonnetwork
+EXTINF:-1 tvg-chno="29" tvg-logo="https://imgur.com/79g2kMA.png",cartoon network
 https://retroblast.tv/hls/0/stream.m3u8
+EXTINF:-1 tvg-chno="30" tvg-logo="https://imgur.com/79g2kMA.png",channel 
 http://103.89.248.26:8082/Discovery-Science/tracks-v1/index.fmp4.m3u8?token=12ade08ed3335cf0ecc6e0e2ddb3aba5c2646f7d-c983008dd1779ceda66f2b7319c32953-1796755303-179674450
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",dw news
+EXTINF:-1 tvg-chno="31" tvg-logo="https://imgur.com/79g2kMA.png",dwnews
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8
 
 
